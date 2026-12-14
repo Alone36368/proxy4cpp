@@ -1,10 +1,9 @@
-#include <spdlog/spdlog.h>
+#include "proxy4cpp/logging/logger.h"
 
 int main()
 {
-    spdlog::set_pattern("[%Y-%m-%d %H:%M:%S.%e] [%^%l%$] [thread %t] %v");
-    spdlog::set_level(spdlog::level::info);
+    proxy4cpp::logging::initialize();
 
-    spdlog::info("proxy4cpp starting");
+    proxy4cpp::logging::info("proxy4cpp starting");
     return 0;
 }
